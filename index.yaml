@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  harsha:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-06-18T17:11:12.18321173Z"
+    description: A Helm chart for Kubernetes
+    digest: bf411aea73ce2fef2fa763339b4cf22cf789718c8907521e43caa75f55e41734
+    name: harsha
+    type: application
+    urls:
+    - harsha-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-18T17:11:12.182598232Z"
